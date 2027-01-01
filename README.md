@@ -49,3 +49,20 @@ GIT_USER=<Your GitHub username> yarn deploy
 ```
 
 If you are using GitHub pages for hosting, this command is a convenient way to build the website and push to the `gh-pages` branch.
+
+## License
+
+Fungi's own website source code and documentation are licensed under the
+[Apache License 2.0](LICENSE), except where another license is identified.
+
+This site was created from the
+[Docusaurus 3.8.1 starter templates](https://github.com/facebook/docusaurus/tree/fa8ae13e668fcbc0481ce10c0a734e2a5b397293/packages/create-docusaurus/templates).
+The retained starter files (including the sample blog, sample images, and
+portions of the configuration and page source) retain their original
+[MIT license and copyright notice](LICENSES/Docusaurus-MIT.txt).
+
+Visual assets, including images, logos, icons, screenshots, and animations
+under `static/img/` and `blog/`, and project names and branding are excluded
+from Fungi's Apache-2.0 grant. Any existing third-party licenses and rights
+remain in effect; no additional trademark or asset rights are granted here.
+Dependencies remain under their respective licenses.
